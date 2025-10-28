@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deploy Your 3D CV Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #00d4ff;
+            text-align: center;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #00d4ff;
+        }
+        .step h3 {
+            color: #333;
+            margin-top: 0;
+        }
+        .code {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+        .button {
+            background: #00d4ff;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 5px;
+        }
+        .button:hover {
+            background: #0099cc;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Deploy Your 3D CV Website</h1>
+        
+        <div class="success">
+            <strong>✅ Your website is ready for deployment!</strong><br>
+            All files are properly configured and ready to go live.
+        </div>
+
+        <div class="step">
+            <h3>📁 Step 1: Prepare Your Files</h3>
+            <p>Make sure you have these files in one folder:</p>
+            <div class="code">
+                fares-cv-portfolio/<br>
+                ├── index.html<br>
+                ├── styles.css<br>
+                ├── script.js<br>
+                ├── resume.pdf<br>
+                ├── project1.jpg (rename your screenshot)<br>
+                ├── project2.jpg (rename your screenshot)<br>
+                ├── project3.jpg (rename your screenshot)<br>
+                └── profile-image.jpg (your photo)
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>🌐 Step 2: Choose Hosting Platform</h3>
+            
+            <h4>Option A: GitHub Pages (Recommended)</h4>
+            <ol>
+                <li>Go to <a href="https://github.com" target="_blank">github.com</a></li>
+                <li>Create new repository: <code>fares-cv-portfolio</code></li>
+                <li>Upload all your files</li>
+                <li>Go to Settings > Pages</li>
+                <li>Select "main" branch and save</li>
+            </ol>
+            <p><strong>Your URL:</strong> <code>https://fares-mohamed-morsi.github.io/fares-cv-portfolio</code></p>
+
+            <h4>Option B: Netlify (Easiest)</h4>
+            <ol>
+                <li>Go to <a href="https://netlify.com" target="_blank">netlify.com</a></li>
+                <li>Sign up with GitHub</li>
+                <li>Drag and drop your folder</li>
+                <li>Get instant URL!</li>
+            </ol>
+
+            <h4>Option C: Vercel (Fastest)</h4>
+            <ol>
+                <li>Go to <a href="https://vercel.com" target="_blank">vercel.com</a></li>
+                <li>Import from GitHub</li>
+                <li>Deploy automatically</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>🖼️ Step 3: Rename Your Images</h3>
+            <p>Rename your screenshot files to match the code:</p>
+            <div class="code">
+                Screenshot 2025-09-20 164337.png → project1.jpg<br>
+                Screenshot 2025-09-20 171556.png → project2.jpg<br>
+                Screenshot 2025-09-20 173220.png → project3.jpg
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>🔗 Step 4: Update Project Links</h3>
+            <p>Update the project links in your HTML to point to your actual projects:</p>
+            <div class="code">
+                <!-- Update these URLs in index.html -->
+                https://fares-mohamed-morsi.github.io/3d-portfolio<br>
+                https://fares-mohamed-morsi.github.io/ecommerce-platform<br>
+                https://fares-mohamed-morsi.github.io/data-dashboard
+            </div>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ Important:</strong> Make sure to test your website locally first by opening index.html in your browser before deploying.
+        </div>
+
+        <div class="step">
+            <h3>🎉 Step 5: Share Your Website!</h3>
+            <p>Once deployed, share your website URL with:</p>
+            <ul>
+                <li>Potential employers</li>
+                <li>Clients</li>
+                <li>Professional network</li>
+                <li>Social media</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="index.html" class="button">👀 Preview Website</a>
+            <a href="https://github.com" target="_blank" class="button">🚀 Deploy to GitHub</a>
+            <a href="https://netlify.com" target="_blank" class="button">⚡ Deploy to Netlify</a>
+        </div>
+
+        <div class="success">
+            <strong>🌟 Congratulations!</strong><br>
+            Your 3D CV website is professional, interactive, and ready to impress!
+        </div>
+    </div>
+</body>
+</html>
